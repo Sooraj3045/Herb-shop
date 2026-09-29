@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #3b2a1a;
+  background-color: #fff6e0;
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #b3261e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 { margin: 0; }
+header p { margin: 5px 0 0 0; }
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  background-color: #3b2a1a;
+  margin: 0;
+  padding: 12px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+nav a:hover {
+  background-color: #e8a317;
+  color: #3b2a1a;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2 { color: #b3261e; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+}
+
+thead { background-color: #e8a317; }
+
+#enquiryForm {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 2px solid #e8a317;
+}
+
+#enquiryForm label {
+  display: block;
+  margin-top: 10px;
+}
+
+#enquiryForm input,
+#enquiryForm textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+#enquiryForm button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #b3261e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #3b2a1a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Day 1 - product cards and heading highlight */
+.highlight { color: #e8a317; }
+
+#productGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 2px solid #e8a317;
+  padding: 15px;
+  text-align: center;
+}
+
+.product-card h3 { margin-top: 0; }
+
+.out-of-stock {
+  opacity: 0.5;
+  background-color: #eeeeee;
+}
+
+/* Day 2 - hover zoom, cart button, messages, search box */
+.product-card { transition: transform 0.2s; }
+.zoom { transform: scale(1.05); }
+
+.cart-btn {
+  background-color: #b3261e;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.cart-btn:disabled {
+  background-color: #999999;
+  cursor: not-allowed;
+}
+
+#searchBox, #categoryFilter {
+  padding: 6px;
+  margin: 0 8px 10px 0;
+}
+
+#cartMessage, #formMessage {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* Day 3 - admin task list */
+#taskInput { padding: 6px; }
+#taskList li { margin-bottom: 8px; }
+
+.delete-btn {
+  margin-left: 10px;
+  background-color: #b3261e;
+  color: white;
+  border: none;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+/* Day 5 - validation error text */
+.error {
+  color: #b3261e;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+  #productGrid {
+    grid-template-columns: 1fr;
+  }
+}
